@@ -6,49 +6,217 @@
   <title>Privacy Policy - Feels Like Weather</title>
   <meta name="description" content="Privacy Policy for the Feels Like Weather app.">
   <style>
-    :root { --bg:#05080b; --panel:#0c141b; --text:#fff; --muted:#d7edf8; --accent:#5fd0ff; --line:rgba(255,255,255,.22); }
-    * { box-sizing:border-box; }
-    body { margin:0; font-family:Arial, Helvetica, sans-serif; background:var(--bg); color:var(--text); line-height:1.5; }
-    a { color:var(--accent); font-weight:700; }
-    .page { width:min(980px, calc(100% - 32px)); margin:0 auto; padding:30px 0 44px; }
-    .card { background:var(--panel); border:1px solid var(--line); border-radius:22px; padding:24px; }
-    h1 { margin:0 0 8px; font-size:clamp(40px,6vw,64px); line-height:1.05; }
-    h2 { margin:28px 0 10px; font-size:clamp(28px,4.2vw,42px); }
-    p, li { font-size:clamp(20px,2.8vw,27px); }
-    p { margin:0 0 14px; }
-    ul { margin:0; padding-left:1.25em; }
-    li { margin:0 0 10px; }
-    .muted { color:var(--muted); font-weight:700; }
-    footer { color:var(--muted); font-size:18px; margin-top:28px; }
+    :root {
+      --bg: #05080b;
+      --panel: #0c141b;
+      --text: #ffffff;
+      --muted: #d7edf8;
+      --accent: #5fd0ff;
+      --focus: #ffd166;
+      --line: rgba(255,255,255,0.32);
+      --max-width: 980px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      font-size: 20px;
+    }
+
+    a {
+      color: var(--accent);
+      font-weight: 700;
+      text-underline-offset: 0.18em;
+      text-decoration-thickness: 0.12em;
+    }
+
+    a:hover {
+      text-decoration-thickness: 0.18em;
+    }
+
+    a:focus-visible {
+      outline: 4px solid var(--focus);
+      outline-offset: 4px;
+      border-radius: 8px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: 12px;
+      top: 12px;
+      z-index: 1000;
+      background: var(--focus);
+      color: #000000;
+      padding: 12px 16px;
+      border-radius: 10px;
+      transform: translateY(-160%);
+      transition: transform 0.15s ease-in-out;
+      font-weight: 800;
+    }
+
+    .skip-link:focus {
+      transform: translateY(0);
+    }
+
+    .page {
+      width: min(var(--max-width), calc(100% - 32px));
+      margin: 0 auto;
+      padding: 30px 0 44px;
+    }
+
+    header,
+    main,
+    footer {
+      display: block;
+    }
+
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 24px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(40px, 6vw, 64px);
+      line-height: 1.05;
+    }
+
+    h2 {
+      margin: 28px 0 10px;
+      font-size: clamp(28px, 4.2vw, 42px);
+      line-height: 1.15;
+    }
+
+    p,
+    li {
+      font-size: clamp(20px, 2.8vw, 27px);
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 1.25em;
+    }
+
+    li {
+      margin: 0 0 10px;
+    }
+
+    .muted {
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 18px;
+      padding: 8px 0;
+      font-size: 22px;
+    }
+
+    footer {
+      color: var(--muted);
+      font-size: 18px;
+      margin-top: 28px;
+    }
+
+    footer p {
+      font-size: 18px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .skip-link {
+        transition: none;
+      }
+    }
   </style>
 </head>
 <body>
-  <main class="page">
-    <article class="card">
-      <h1>Privacy Policy</h1>
-      <p class="muted">Feels Like Weather</p>
-      <p>Effective date: April 29, 2026</p>
-      <h2>Overview</h2>
-      <p>Feels Like Weather is a weather application that helps users understand what the weather feels like outside. The app is designed with large text, high contrast, and simple controls.</p>
-      <h2>Information the app uses</h2>
-      <p>The app may use location information to retrieve weather for the user’s current location. Users may also type a city, state, ZIP code, postal code, or coordinates to request weather for another location.</p>
-      <h2>Location information</h2>
-      <p>If the user chooses to use device location, the app requests permission from the device operating system. Location is used to request weather and related forecast information. The app does not sell location information.</p>
-      <h2>Weather and geocoding services</h2>
-      <p>To provide weather results, the app sends the requested location or coordinates to weather and geocoding services. These services return weather, forecast, and place information needed by the app.</p>
-      <h2>Stored information on the device</h2>
-      <p>The app may store app settings, recent location history, and diagnostic/debug information locally on the device to support normal app operation and troubleshooting.</p>
-      <h2>Data sharing</h2>
-      <p>Feels Like Weather does not sell personal information. The app uses network services only as needed to look up location and weather information requested by the user.</p>
-      <h2>Children’s privacy</h2>
-      <p>The app is not designed to collect personal information from children.</p>
-      <h2>Contact</h2>
-      <p>For questions about this privacy policy, contact iMcNally through the support contact listed on the app store page or the main Feels Like Weather website.</p>
-      <h2>Changes to this policy</h2>
-      <p>This policy may be updated as the app changes. The effective date above will be updated when the policy changes.</p>
-      <p><a href="index.html">Back to Feels Like Weather</a></p>
-    </article>
-    <footer><p>&copy; 2026 iMcNally. Feels Like Weather.</p></footer>
-  </main>
+  <a class="skip-link" href="#main-content">Skip to privacy policy</a>
+
+  <div class="page">
+    <header>
+      <a class="back-link" href="index.html">Back to Feels Like Weather home page</a>
+    </header>
+
+    <main id="main-content">
+      <article class="card" aria-labelledby="privacy-heading">
+        <h1 id="privacy-heading">Privacy Policy</h1>
+        <p class="muted">Feels Like Weather</p>
+        <p>Effective date: April 29, 2026</p>
+
+        <section aria-labelledby="overview-heading">
+          <h2 id="overview-heading">Overview</h2>
+          <p>Feels Like Weather is a weather application that helps users understand what the weather feels like outside. The app is designed with large text, high contrast, and simple controls.</p>
+        </section>
+
+        <section aria-labelledby="information-heading">
+          <h2 id="information-heading">Information the app uses</h2>
+          <p>The app may use location information to retrieve weather for the user’s current location. Users may also type a city, state, ZIP code, postal code, or coordinates to request weather for another location.</p>
+        </section>
+
+        <section aria-labelledby="location-heading">
+          <h2 id="location-heading">Location information</h2>
+          <p>If the user chooses to use device location, the app requests permission from the device operating system. Location is used to request weather and related forecast information. The app does not sell location information.</p>
+        </section>
+
+        <section aria-labelledby="services-heading">
+          <h2 id="services-heading">Weather and geocoding services</h2>
+          <p>To provide weather results, the app sends the requested location or coordinates to weather and geocoding services. These services return weather, forecast, and place information needed by the app.</p>
+        </section>
+
+        <section aria-labelledby="stored-heading">
+          <h2 id="stored-heading">Stored information on the device</h2>
+          <p>The app may store app settings, recent location history, and diagnostic or debug information locally on the device to support normal app operation and troubleshooting.</p>
+        </section>
+
+        <section aria-labelledby="sharing-heading">
+          <h2 id="sharing-heading">Data sharing</h2>
+          <p>Feels Like Weather does not sell personal information. The app uses network services only as needed to look up location and weather information requested by the user.</p>
+        </section>
+
+        <section aria-labelledby="children-heading">
+          <h2 id="children-heading">Children’s privacy</h2>
+          <p>The app is not designed to collect personal information from children.</p>
+        </section>
+
+        <section aria-labelledby="contact-heading">
+          <h2 id="contact-heading">Contact</h2>
+          <p>For questions about this privacy policy, contact iMcNally through the support contact listed on the app store page or the main Feels Like Weather website.</p>
+        </section>
+
+        <section aria-labelledby="changes-heading">
+          <h2 id="changes-heading">Changes to this policy</h2>
+          <p>This policy may be updated as the app changes. The effective date above will be updated when the policy changes.</p>
+        </section>
+
+        <p><a href="index.html">Back to Feels Like Weather home page</a></p>
+      </article>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 iMcNally. Feels Like Weather.</p>
+    </footer>
+  </div>
 </body>
 </html>
